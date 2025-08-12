@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/_Scenes/MainMenu.unity
+    guid: da3ef37e8ab83f94baaaac6d5c3dea0e
+  - enabled: 1
+    path: Assets/_Scenes/MenuChapter.unity
+    guid: bf1204c88c0dd7843a205aa74b6bd5ad
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Belajar/Chapter1_Belajar_Level1.unity
+    guid: 4102be4763dd78c4c8d78b8f716f5be5
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Belajar/Chapter1_Belajar_Level2.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Belajar/Chapter1_Belajar_Level3.unity
+    guid: 93c4a1825ed10ee46a74dfb8ad4834f4
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Belajar/Chapter1_Belajar_Level4.unity
+    guid: 305925bc15395764a852fd4bd46c6066
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Bermain/Chapter1_Bermain_Level1.unity
+    guid: 326147119e30a7645815a5d761d973de
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Bermain/Chapter1_Bermain_Level2.unity
+    guid: b72e9a54ebb96c54a9eb5c6a3f370ef5
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Bermain/Chapter1_Bermain_Level3.unity
+    guid: 6377cc4270d4b6a41a532fd51e3e6212
+  - enabled: 1
+    path: Assets/_Scenes/Chapter1/Bermain/Chapter1_Bermain_Level4.unity
+    guid: 7c9a7736f522ea34ba4bd7ebf111d30e
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Belajar/Chapter2_Belajar_Level1.unity
+    guid: 9af206c2781767942b3a54bb9e4859c8
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Belajar/Chapter2_Belajar_Level2.unity
+    guid: c192b1247faaeb44ab310db54c3b235b
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Belajar/Chapter2_Belajar_Level3.unity
+    guid: f7c007cc7920b0942a70ae62f1ba4d5b
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Belajar/Chapter2_Belajar_Level4.unity
+    guid: 2b234a11bed5fe442bab6de560d275a4
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Bermain/Chapter2_Bermain_Level1.unity
+    guid: 7f56e51b97f904445b5c75663c2aa35e
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Bermain/Chapter2_Bermain_Level2.unity
+    guid: 700eae74c9d1ece4e992a885be9f9cdf
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Bermain/Chapter2_Bermain_Level3.unity
+    guid: edd0f72192ec98e45a17d1774ef859f3
+  - enabled: 1
+    path: Assets/_Scenes/Chapter2/Bermain/Chapter2_Bermain_Level4.unity
+    guid: e23923395218a46488f2bbde97ca38fe
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level1.unity
+    guid: d2af6db4b229ab34d8ac3b60aa5e79cb
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level2.unity
+    guid: fe933b24f404cca4e9471706c0cedb97
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level3.unity
+    guid: 349afbd6056340642a65e09601f2934f
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level4.unity
+    guid: b2ef2d8040f0aa948a7dfe00d98f2f56
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Bermain/Chapter3_Bermain_Level1.unity
+    guid: 785ef74291271cb4493165214f0e9b9e
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Bermain/Chapter3_Bermain_Level2.unity
+    guid: 03273426112dea4408d62374ac5f3bcf
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Bermain/Chapter3_Bermain_Level3.unity
+    guid: 1f5850bdbe121dd4ca7648825dec61f3
+  - enabled: 1
+    path: Assets/_Scenes/Chapter3/Bermain/Chapter3_Bermain_Level4.unity
+    guid: 55f2f408437853344875637ace974dea
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Belajar/Chapter4_Belajar_Level1.unity
+    guid: 85e6c70196f28c641af54efb03769fea
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Belajar/Chapter4_Belajar_Level2.unity
+    guid: 8944b788bfeaab34ca2a9dec19db4e8f
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Belajar/Chapter4_Belajar_Level3.unity
+    guid: b25bc1fe1681b16448db6ddecd33a8d8
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Belajar/Chapter4_Belajar_Level4.unity
+    guid: 258e74b0f30f61942ab460e9b8c8fb24
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Bermain/Chapter4_Bermain_Level1.unity
+    guid: c76efb860bfa96143900e5085ae1b7cf
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Bermain/Chapter4_Bermain_Level2.unity
+    guid: 524c5bd8f7e19914e8dbc11df40fb711
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Bermain/Chapter4_Bermain_Level3.unity
+    guid: 6a4982ac3d8759a4fbafdf80880148d8
+  - enabled: 1
+    path: Assets/_Scenes/Chapter4/Bermain/Chapter4_Bermain_Level4.unity
+    guid: 42b8612b3f392dc47aea4286e20d4e26
+  - enabled: 1
+    path: Assets/_Scenes/GameSelesaiBermain.unity
+    guid: 67cc42b9e84282a419b0cc7737041623
+  - enabled: 1
+    path: Assets/_Scenes/GameSelesaiBelajar.unity
+    guid: 60d61646e3a236942a55159f5420f838
+  m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: 97534a49a5298494297f4b1ae28cb884, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 92f26b8e28ff8b5428edd9dcbcda429c, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: b3f3a1e1e48455d4c8786d952758161e, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 892408a494a90ed45bb7dbf987fb3531, type: 2}
