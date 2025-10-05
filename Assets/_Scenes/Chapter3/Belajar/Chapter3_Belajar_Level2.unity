@@ -920,7 +920,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 9cb20d1c7555a0943b3e42311058e9fb, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 15c82de152c38ff448045e8f5df2aa66, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1656,7 +1656,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 0,02
+  m_text: 0,80
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3062,7 +3062,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8962976486972341920, guid: 4cdbb6d74819d384c8f1f893871d8ae2, type: 3}
       propertyPath: ID
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3391,7 +3391,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: f7fa82d6735b9764b9f53a7b3b3ce09c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 32845878cd1b3944385754f8cb82a599, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3502,7 +3502,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 0,2
+  m_text: 0,08
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3529,8 +3529,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 20
@@ -3591,7 +3591,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 0,22
+  m_text: 0,88
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3680,7 +3680,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 0,28
+  m_text: 0,81
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3937,7 +3937,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: ed958d228985b7d478d79b74c21230b3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 90ba587e426eed54d928cd3fc26566d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

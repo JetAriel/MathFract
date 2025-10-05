@@ -425,6 +425,15 @@ MonoBehaviour:
   - {fileID: 1751437963906656510}
   - {fileID: 1751437963029021790}
   - {fileID: 1751437963809941321}
+  Tahap1_Menyamakan: {fileID: 0}
+  Tahap2_Operasi: {fileID: 0}
+  Tahap1_Objects: []
+  Tahap2_Objects: []
+  Tahap1_DragObjects: []
+  Tahap2_DragObjects: []
+  Tahap1_Angka: 
+  Tahap2_Angka: 
+  JedaAntarTahap: 1
 --- !u!4 &835758815
 Transform:
   m_ObjectHideFlags: 0
@@ -618,6 +627,7 @@ MonoBehaviour:
   GameSelesai: 1
   Target: 0
   DataSaatIni: 0
+  delayBeforeNextLevel: 1
   Teks_Level: {fileID: 3685024981233078934}
   Teks_Waktu: {fileID: 9177610473925651094}
   Teks_Score: {fileID: 7661687356542650994}
@@ -1570,7 +1580,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 5%
+  m_text: 0,9
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -1597,8 +1607,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 32
-  m_fontSizeBase: 32
+  m_fontSize: 35
+  m_fontSizeBase: 35
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 20
@@ -2976,7 +2986,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8962976486972341920, guid: 4cdbb6d74819d384c8f1f893871d8ae2, type: 3}
       propertyPath: ID
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3305,7 +3315,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: dcba15ea1f5908444b9c48623739edec, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4e8be902892dce64ab8de96ee8ccb9e5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3416,7 +3426,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 1%
+  m_text: 9,0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3505,7 +3515,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 51%
+  m_text: 0,99
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3594,7 +3604,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 15%
+  m_text: 0,09
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
   m_sharedMaterial: {fileID: 1811821987510423386, guid: 021a66a6b2387e44cb6abcfb243ed848, type: 2}
@@ -3621,8 +3631,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 20
@@ -3851,7 +3861,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: fa0542934b7194f44bf9f0e271ff7471, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e29635c173db5494fad77173c1df8b50, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4487,7 +4497,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -7, y: 0.0000076294}
+  m_AnchoredPosition: {x: -22, y: 0.0000076294}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &8615643565263487452

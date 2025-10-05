@@ -12,9 +12,6 @@ EditorBuildSettings:
     path: Assets/_Scenes/MainMenu.unity
     guid: da3ef37e8ab83f94baaaac6d5c3dea0e
   - enabled: 1
-    path: Assets/_Scenes/MenuChapter.unity
-    guid: bf1204c88c0dd7843a205aa74b6bd5ad
-  - enabled: 1
     path: Assets/_Scenes/Chapter1/Belajar/Chapter1_Belajar_Level1.unity
     guid: 4102be4763dd78c4c8d78b8f716f5be5
   - enabled: 1
@@ -64,16 +61,16 @@ EditorBuildSettings:
     guid: e23923395218a46488f2bbde97ca38fe
   - enabled: 1
     path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level1.unity
-    guid: d2af6db4b229ab34d8ac3b60aa5e79cb
+    guid: 9f67e13ca09d57845b638269733e8c4d
   - enabled: 1
     path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level2.unity
-    guid: fe933b24f404cca4e9471706c0cedb97
-  - enabled: 1
-    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level3.unity
     guid: 349afbd6056340642a65e09601f2934f
   - enabled: 1
+    path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level3.unity
+    guid: 1500591844f726f449845937e7150d8d
+  - enabled: 1
     path: Assets/_Scenes/Chapter3/Belajar/Chapter3_Belajar_Level4.unity
-    guid: b2ef2d8040f0aa948a7dfe00d98f2f56
+    guid: 042ef43d622a8414f8a7d0753f978f67
   - enabled: 1
     path: Assets/_Scenes/Chapter3/Bermain/Chapter3_Bermain_Level1.unity
     guid: 785ef74291271cb4493165214f0e9b9e

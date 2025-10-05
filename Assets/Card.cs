@@ -1,7 +1,7 @@
 using UnityEngine;
-using UnityEngine.UI; // Untuk Image dan Button
-using UnityEngine.EventSystems; // Untuk event klik (jika diperlukan, tapi Button.onClick sudah cukup)
-using System; // Untuk IComparable (jika sorting by value, tidak dipakai langsung di sini)
+using UnityEngine.UI; 
+using UnityEngine.EventSystems; 
+using System; 
 
 public class Card : MonoBehaviour
 {
@@ -54,7 +54,7 @@ public class Card : MonoBehaviour
         // Hanya proses klik jika kartu tertutup dan belum cocok
         if (!isFlipped && !isMatched)
         {
-            gameManager.CardClicked(this); // Beri tahu game manager kartu ini diklik
+            gameManager.CardClicked(this); 
         }
     }
 
@@ -62,10 +62,8 @@ public class Card : MonoBehaviour
     public void SetMatched()
     {
         isMatched = true;
-        cardButton.interactable = false; // Kartu yang cocok tidak bisa diklik lagi
+        cardButton.interactable = false; 
         cardImage.color = new Color(1f, 1f, 1f, 1f);
-
-        // Mungkin tambahkan efek visual/suara di sini
     }
 
     // Metode untuk mengatur referensi GameManager
@@ -81,7 +79,7 @@ public class Card : MonoBehaviour
         return (float)numerator / denominator;
     }
 
-    // Metode untuk mendapatkan nilai pecahan dalam string (untuk debugging, opsional)
+    // Metode untuk mendapatkan nilai pecahan dalam string (untuk debugging)
     public string GetFractionString()
     {
         return $"{numerator}/{denominator}";
