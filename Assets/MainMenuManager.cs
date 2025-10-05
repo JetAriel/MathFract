@@ -5,43 +5,42 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 
+// 🔹 Mengatur tampilan dan logika menu utama (Main Menu)
 public class MainMenuManager : MonoBehaviour
 {
+    // Struktur untuk menyimpan elemen UI setiap chapter
     [System.Serializable]
     public class ChapterUIElements
     {
         [Header("Panel & Tombol Chapter")]
-        public GameObject chapterPanel; // GameObject induk yang menampung semua UI untuk chapter ini
-        public Button btnBelajar;      // Tombol untuk mode "Belajar"
-        public Button btnBermain;      // Tombol untuk mode "Bermain"
+        public GameObject chapterPanel;   // Panel utama untuk setiap chapter
+        public Button btnBelajar;         // Tombol untuk mode Belajar
+        public Button btnBermain;         // Tombol untuk mode Bermain
 
         [Header("Gembok Mode (OverlayButton)")]
-        // GameObject untuk ikon gembok yang menutupi tombol "Belajar"
-        public GameObject lockModeBelajar;
-        // GameObject untuk ikon gembok yang menutupi tombol "Bermain"
-        public GameObject lockModeBermain;
+        public GameObject lockModeBelajar; // Ikon gembok mode Belajar
+        public GameObject lockModeBermain; // Ikon gembok mode Bermain
 
         [Header("Overlay Kunci Seluruh Chapter")]
-        // GameObject (Panel/Image) yang menutupi seluruh chapter jika terkunci
-        public GameObject overlayKunciSeluruhChapter;
+        public GameObject overlayKunciSeluruhChapter; // Overlay pengunci seluruh chapter
     }
 
-    // Array ini akan diisi di Inspector dengan elemen UI untuk setiap chapter (misal 4 chapter)
+    // 🔸 Menyimpan elemen UI dari semua chapter (diatur lewat Inspector)
     public ChapterUIElements[] allChaptersUI;
 
-    // Metode ini dipanggil saat GameObject aktif atau diaktifkan (misal saat scene dimuat)
+    // 🔸 Dipanggil saat objek aktif
     void OnEnable()
     {
         UpdateUIBasedOnProgress();
     }
 
-    // Metode ini dipanggil sekali saat GameObject pertama kali diaktifkan
+    // 🔸 Dipanggil sekali saat scene dimulai
     void Start()
     {
         UpdateUIBasedOnProgress();
     }
 
-    // Metode utama untuk memperbarui tampilan UI berdasarkan progres pemain
+    // 🔸 Memperbarui tampilan tombol dan kunci berdasarkan progres pemain
     public void UpdateUIBasedOnProgress()
     {
         for (int i = 0; i < allChaptersUI.Length; i++)
@@ -51,67 +50,43 @@ public class MainMenuManager : MonoBehaviour
 
             Debug.Log($"--- Memeriksa Chapter {chapterNum} ---");
 
-            // Cek apakah chapter utama terkunci atau tidak
+            // Cek apakah chapter sudah terbuka
             bool chapterUnlockedMain = (chapterNum == 1) ? true : PlayerPrefs.GetInt(Data.GetChapterCompleteKey(chapterNum - 1), 0) == 1;
-            Debug.Log($"Chapter {chapterNum} Unlocked Main: {chapterUnlockedMain}");
 
-            // Tampilkan / sembunyikan overlay seluruh chapter
+            // Tampilkan / sembunyikan overlay pengunci chapter
             if (chapterUI.overlayKunciSeluruhChapter != null)
-            {
                 chapterUI.overlayKunciSeluruhChapter.SetActive(!chapterUnlockedMain);
-                Debug.Log($"Overlay Chapter {chapterNum} Aktif: {!chapterUnlockedMain}");
-            }
 
-            // --- MODE BELAJAR ---
-            bool belajarModeUnlocked = chapterUnlockedMain; // default true untuk chapter 1
+            // --- Mode Belajar ---
+            bool belajarModeUnlocked = chapterUnlockedMain;
             if (chapterNum > 1)
-            {
                 belajarModeUnlocked = PlayerPrefs.GetInt(Data.GetChapterCompleteKey(chapterNum - 1), 0) == 1;
-            }
-            Debug.Log($"Belajar Mode Chapter {chapterNum} Unlocked: {belajarModeUnlocked}");
 
+            // Atur tombol dan gembok mode Belajar
             if (chapterUI.btnBelajar != null)
-            {
-                bool isBelajarInteractable = chapterUnlockedMain && belajarModeUnlocked;
-                chapterUI.btnBelajar.interactable = isBelajarInteractable;
-                Debug.Log($"Tombol BELAJAR Chapter {chapterNum} Interactable: {isBelajarInteractable}");
-            }
+                chapterUI.btnBelajar.interactable = chapterUnlockedMain && belajarModeUnlocked;
 
             if (chapterUI.lockModeBelajar != null)
-            {
                 chapterUI.lockModeBelajar.SetActive(!belajarModeUnlocked);
-                Debug.Log($"Gembok Mode BELAJAR Chapter {chapterNum} Aktif: {!belajarModeUnlocked}");
-            }
 
-            // --- MODE BERMAIN ---
+            // --- Mode Bermain ---
             bool bermainModeUnlocked = PlayerPrefs.GetInt(Data.GetChapterModeUnlockKey(chapterNum, "Belajar"), 0) == 1;
-            Debug.Log($"Bermain Mode Chapter {chapterNum} Unlocked: {bermainModeUnlocked}");
 
+            // Atur tombol dan gembok mode Bermain
             if (chapterUI.btnBermain != null)
-            {
-                bool isBermainInteractable = chapterUnlockedMain && bermainModeUnlocked;
-                chapterUI.btnBermain.interactable = isBermainInteractable;
-                Debug.Log($"Tombol BERMAIN Chapter {chapterNum} Interactable: {isBermainInteractable}");
-            }
+                chapterUI.btnBermain.interactable = chapterUnlockedMain && bermainModeUnlocked;
 
             if (chapterUI.lockModeBermain != null)
-            {
                 chapterUI.lockModeBermain.SetActive(!bermainModeUnlocked);
-                Debug.Log($"Gembok Mode BERMAIN Chapter {chapterNum} Aktif: {!bermainModeUnlocked}");
-            }
         }
     }
 
-
-
-    // --- FUNGSI DEBUGGING/DEVELOPMENT ONLY ---
-    // Gunakan fungsi ini untuk mereset semua progres yang tersimpan (berguna untuk testing)
+    // 🔸 Debug: reset semua progres PlayerPrefs dan muat ulang Main Menu
     public void ResetProgressDebug()
     {
-        PlayerPrefs.DeleteAll(); // Hapus semua data PlayerPrefs
-        PlayerPrefs.Save(); // Simpan perubahan ke disk
+        PlayerPrefs.DeleteAll();
+        PlayerPrefs.Save();
         Debug.Log("Semua progres game telah dihapus! Muat ulang MainMenu.");
-        SceneManager.LoadScene("MainMenu"); // Muat ulang scene MainMenu untuk refresh UI
+        SceneManager.LoadScene("MainMenu");
     }
-   
 }

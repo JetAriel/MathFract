@@ -12,10 +12,8 @@ public class Swipe_Menu : MonoBehaviour
 
     private bool isInitialized = false;
 
-    // --- TAMBAHAN KRUSIAL ---
     // Flag untuk memastikan posisi awal sudah diset sebelum logika Update() berjalan
     private bool hasInitialPosition = false;
-    // --- AKHIR TAMBAHAN KRUSIAL ---
 
     void Start()
     {
@@ -49,7 +47,7 @@ public class Swipe_Menu : MonoBehaviour
             scrollbar.GetComponent<Scrollbar>().value = 0f;
             scroll_pos = 0f;
         }
-        else // Jika tidak ada anak
+        else
         {
             scroll_pos = 0f;
         }

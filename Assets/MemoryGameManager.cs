@@ -1,8 +1,8 @@
 using UnityEngine;
-using UnityEngine.UI; // Untuk GridLayoutGroup, Image
-using System.Collections; // Untuk Coroutine
-using System.Collections.Generic; // Untuk List
-using UnityEngine.SceneManagement; // Untuk SceneManager
+using UnityEngine.UI; 
+using System.Collections;
+using System.Collections.Generic; 
+using UnityEngine.SceneManagement; 
 
 public class MemoryGameManager : MonoBehaviour
 {
@@ -60,10 +60,9 @@ public class MemoryGameManager : MonoBehaviour
         {
             gameSystem.Target = pairsToGenerate; // Target adalah jumlah pasangan yang harus ditemukan
             gameSystem.DataSaatIni = 0; // Reset progres pemain di GameSystem untuk level ini
-            // Debug.Log($"[MemoryGameManager Debug] GameSystem Target set to: {gameSystem.Target}"); // Debugging
-            // Debug.Log($"[MemoryGameManager Debug] GameSystem DataSaatIni set to: {gameSystem.DataSaatIni}"); // Debugging
+
         }
-        // --- AKHIR PENTING ---
+        
 
         // Instansiasi kartu dan tempatkan di grid
         foreach (CardData data in selectedCardData)
@@ -264,7 +263,7 @@ public class MemoryGameManager : MonoBehaviour
         canClick = true; // Sekarang pemain bisa klik
     }
 
-    // --- FUNGSI KRUSIAL: Dipanggil Card.cs saat kartu diklik ---
+    // FUNGSI KRUSIAL: Dipanggil Card.cs saat kartu diklik 
     public void CardClicked(Card clickedCard)
     {
         // Abaikan klik jika tidak boleh klik, kartu null, sudah cocok, atau sudah terbuka.
